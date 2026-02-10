@@ -1,0 +1,5 @@
+{
+  "name": "gestion argent",
+  "description": "Une application moderne pour gérer les cotisations des membres d'une association, avec un tableau de bord analytique et un suivi mensuel précis.",
+  "requestFramePermissions": []
+}
